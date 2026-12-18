@@ -7,4 +7,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="CalculateLine.cs" />
+    <Compile Remove="HelloWorld.cs" />
+  </ItemGroup>
+
 </Project>
