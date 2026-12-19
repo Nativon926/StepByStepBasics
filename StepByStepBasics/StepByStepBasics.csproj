@@ -18,6 +18,7 @@
     <Compile Remove="NumberSquare.cs" />
     <Compile Remove="PercentageGrade.cs" />
     <Compile Remove="PrintTriangle.cs" />
+    <Compile Remove="Receipt2.cs" />
   </ItemGroup>
 
 </Project>
