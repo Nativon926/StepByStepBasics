@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <Compile Remove="CalculateLine.cs" />
+    <Compile Remove="EvenAverage.cs" />
     <Compile Remove="HelloWorld.cs" />
     <Compile Remove="NumberLoops.cs" />
   </ItemGroup>
