@@ -15,7 +15,11 @@ namespace StepByStepBasics
         {
             for (int row = 1; row <= 6; row++)
             {
-                Console.WriteLine("#");
+                for(int col = 1; col <= row; col++)
+                {
+                    Console.Write("#");
+                }
+                Console.WriteLine();
             }
         }
     }
