@@ -16,6 +16,7 @@
     <Compile Remove="InchesToCentimeters.cs" />
     <Compile Remove="NumberLoops.cs" />
     <Compile Remove="NumberSquare.cs" />
+    <Compile Remove="PercentageGrade.cs" />
   </ItemGroup>
 
 </Project>
