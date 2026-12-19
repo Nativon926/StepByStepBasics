@@ -13,12 +13,12 @@ namespace StepByStepBasics
             int maxEven = 0;
             int inputVal = 0;
 
-            Console.WriteLine("how many integers?");
+            Console.Write("how many integers? ");
             totalCount = Convert.ToInt32(Console.ReadLine());
 
             for(int i = 0; i < totalCount; i++)
             {
-                Console.Write("int? ");
+                Console.Write("next integer? ");
                 inputVal = Convert.ToInt32(Console.ReadLine());
                 if (inputVal % 2 == 0)
                 {
@@ -29,8 +29,8 @@ namespace StepByStepBasics
                     }
                 }
             }
-            Console.WriteLine("even sum: {0}", totalEvenSum);
-            Console.WriteLine("max even: {0}", maxEven);
+            Console.WriteLine("even sum = {0}", totalEvenSum);
+            Console.WriteLine("even max = {0}", maxEven);
         }
     }
 }
