@@ -8,9 +8,17 @@ namespace CodeStepByStepArrays
     {
         public static void Main(string[] args)
         {
-            int[] list = {2, 2, 2, 2, 2};
-            Mystery2(list);
+            int[] list = {6, 0, -1, 3, -2, 0, 4};
+            ArrayMysteryExam4(list);
             Console.WriteLine(string.Join(", ", list));
+        }
+
+        public static void ArrayMysteryExam4(int[] a)
+        {
+            for(int i = 1; i < a.Length; i++) {
+                a[i] = a[a.Length - 1 - i] - a[i - 1];
+            }
+            Console.WriteLine(a);
         }
 
         public static void Mystery2(int[] list)
