@@ -12,16 +12,16 @@ namespace StepByStepBasics
             int inches = 0;
             double centimeters = 0;
 
-            Console.WriteLine("This program converts feet and inches to centimeters");
+            Console.WriteLine("This program converts feet and inches to centimeters.");
 
-            Console.Write("Enter the number of feet: ");
+            Console.Write("Enter number of feet: ");
             feet = Convert.ToInt32(Console.ReadLine());
 
-            Console.Write("Enter the number of inches: ");
+            Console.Write("Enter number of inches: ");
             inches = Convert.ToInt32(Console.ReadLine());
 
             centimeters = (feet * 12 + inches) * 2.54;
-            Console.WriteLine("{0} ft {1} in = {2:F2} cm", feet, inches, centimeters);
+            Console.WriteLine("{0}ft {1}in = {2:F1}cm", feet, inches, centimeters);
         }
     }
 }
