@@ -13,7 +13,9 @@
     <Compile Remove="EvenSumMax.cs" />
     <Compile Remove="FearTheTree.cs" />
     <Compile Remove="HelloWorld.cs" />
+    <Compile Remove="InchesToCentimeters.cs" />
     <Compile Remove="NumberLoops.cs" />
+    <Compile Remove="NumberSquare.cs" />
   </ItemGroup>
 
 </Project>
