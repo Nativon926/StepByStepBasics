@@ -11,14 +11,14 @@ namespace StepByStepBasics
             int standfordScore = 0;
             int calScore = 0;
 
-            Console.Write("Standford: How many points did they score? ");
+            Console.Write("Stanford: How many points did they score? ");
             standfordScore = Convert.ToInt32(Console.ReadLine());
             Console.Write("Cal: How many points did they score? ");
             calScore = Convert.ToInt32(Console.ReadLine());
 
             if (standfordScore > calScore)
             {
-                Console.Write("Standford won!");
+                Console.Write("Stanford won!");
             }
             else
             {
