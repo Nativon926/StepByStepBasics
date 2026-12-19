@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="CodeStepByStepArrays/CodeStepByStepArrays.csproj" Id="a9ba7d98-09c9-4428-b9fc-29b8fd8b8f05" />
+  <Project Path="CodeStepByStepLibrary/CodeStepByStepLibrary.csproj" Id="7e3065ac-e1e1-4a4a-b8eb-8f7125fb7729" />
   <Project Path="StepByStepBasics/StepByStepBasics.csproj" />
 </Solution>
