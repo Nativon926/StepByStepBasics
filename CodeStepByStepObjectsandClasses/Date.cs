@@ -21,7 +21,9 @@ namespace CodeStepByStepObjectsandClasses
             Date lastDayOfMonth = new Date(month, lastDay);
             lastDayOfMonth.NextDay();
             Console.WriteLine(lastDayOfMonth.ToString());
-            
+
+            Date mar10 = new Date(3, 10);
+            Console.WriteLine("Absolute day for " + mar10.ToString() + " is " + mar10.AbsoluteDay());
 
         }
     }
@@ -80,6 +82,31 @@ namespace CodeStepByStepObjectsandClasses
         public override string ToString()
         {
             return month.ToString("D2") +"/" + day.ToString("D2");
+        }
+
+        public int AbsoluteDay()
+        {
+            // start at current day of month
+            int totalDay = day;
+
+            // go through and add the previous month's days to totalDay.
+            for(int i = 1; i < month; i++)
+            {
+                if(i == 4 || i == 6 || i == 9 || i == 11)
+                {
+                    totalDay += 30;
+                }
+                else if(i == 2)
+                {
+                    totalDay += 28;
+                }
+                else
+                {
+                    totalDay += 31;
+                }
+            }
+
+            return totalDay;
         }
     }
 }
