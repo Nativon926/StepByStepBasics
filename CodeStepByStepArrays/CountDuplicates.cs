@@ -10,8 +10,8 @@ namespace CodeStepByStepArrays
         {
             int[] array1 = new int[] { 1, 4, 2, 4, 7, 1, 1, 9, 2, 3, 4, 1 };
             int[] simpleArray = new int[] { 1, 1, 1, 1 };
-            int[] array2 = new int[] {}
-            Console.WriteLine(CountDuplicatesMethod(simpleArray));
+            int[] array2 = new int[] { 1, 2, 3, 1, 2, 3 };
+            Console.WriteLine(CountDuplicatesMethod(array2));
 
         }
 
@@ -21,7 +21,8 @@ namespace CodeStepByStepArrays
 
             for(int i = 0; i < list.Length; i++)
             {
-                for (int j = 1; j < list.Length; j++)
+                // Check all indexes before i. *
+                for (int j = 0; j < i; j++)
                 {
                     if (list[i] == list[j])
                     {
@@ -30,7 +31,6 @@ namespace CodeStepByStepArrays
                     }
                 }
             }
-
             return count;
         }
     }
