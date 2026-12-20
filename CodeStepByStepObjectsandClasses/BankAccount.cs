@@ -20,10 +20,10 @@ namespace CodeStepByStepObjectsandClasses
             jimAcc.TransactionFee(5);
 
             BankAccount benAcc = new BankAccount("Ben");
-            benAcc.Deposit(90);
+            benAcc.Deposit(20);
             BankAccount aliceAcc = new BankAccount("Alice");
-            aliceAcc.Deposit(25);
-            benAcc.Transfer(aliceAcc, 5);
+            aliceAcc.Deposit(10);
+            benAcc.Transfer(aliceAcc, 30);
             Console.WriteLine(benAcc.ToString());
             Console.WriteLine(aliceAcc.ToString());
 
@@ -31,6 +31,21 @@ namespace CodeStepByStepObjectsandClasses
             benAcc.Transfer(aliceAcc, 5);
             Console.WriteLine(benAcc.ToString());
             Console.WriteLine(aliceAcc.ToString());
+
+            BankAccount marty = new BankAccount("Marty");
+            BankAccount benson = new BankAccount("Benson");
+            benson.Deposit(65);
+            marty.Deposit(45);
+
+            //Transfer 10, first transactions
+            benson.Transfer(marty, 10);
+            Console.WriteLine(benson.ToString());
+            Console.WriteLine(marty.ToString());
+
+            // attempt to transfer 0, second transaction?
+            benson.Transfer(marty, 0);
+            Console.WriteLine(benson.ToString());
+            Console.WriteLine(marty.ToString());
 
         }
     }
@@ -116,6 +131,10 @@ namespace CodeStepByStepObjectsandClasses
         {
             double transferFee = 5;
             double total = transferFee + amount;
+            if(balance == 0 || amount == 5.00)
+            {
+                return;
+            }
             if (balance >= total)
             {
                 balance -= total;
@@ -124,12 +143,13 @@ namespace CodeStepByStepObjectsandClasses
                 destination.transAmount++;
                 return;
             }
-            else if (balance < amount || balance > 5.00)
+            else if (balance < amount && balance > 5.00)
             {
                 amount = balance - transferFee;
                 destination.balance += amount;
                 balance = 0;
                 transAmount++;
+                destination.transAmount++;
                 return;
             }
             return;
