@@ -1,0 +1,69 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace CodeStepByStepObjectsandClasses
+{
+    internal class BankAccountMain
+    {
+        public static void Main()
+        {
+            BankAccount ba = new BankAccount("Miranda");
+            int amount = 100;
+            ba.Deposit(amount);
+
+            Console.WriteLine("You deposited: {0}\nYour new balance is: {1}", amount, ba.Balance);
+
+        }
+    }
+
+    internal class BankAccount
+    {
+        private string name;
+        private double balance;
+
+        // Default constructor, creates a new account for the user with a balance of 0
+        public BankAccount(string n)
+        {
+            this.name = n;
+            balance = 0;
+        }
+
+        // Read-only account name as a string
+        public string Name
+        {
+            get { return name; }
+        }
+
+        // Read-only account balance as a double
+        public double Balance
+        {
+            get { return balance; }
+        }
+
+        // Deposits the set amount of money into the user's account
+        public void Deposit(double amount)
+        {
+            // Add to balance if amount is positive.
+            if (amount >= 0)
+            {
+                balance += amount;
+            }
+
+            // If negative do nothing.
+        }
+
+        // Withdraws a set amount of money from the user's account unless it's over the amount they have available.
+        public void Withdraw(double amount)
+        {
+            // if the amount is equal to or less than the balance withdraw
+            if (amount <= balance)
+            {
+                balance -= amount;
+            }
+
+            // Otherwise, do nothing.
+        }
+    }
+
+}
