@@ -10,13 +10,18 @@ namespace CodeStepByStepObjectsandClasses
         {
             int month = 8;
             int day = 5;
+            int lastDay = 31;
 
             Date birthday = new Date(month, day);
             Console.WriteLine(birthday.ToString());
             Console.WriteLine(birthday.Day);
             Console.WriteLine(birthday.Month);
             Console.WriteLine(birthday.DaysInMonth());
-            Console.WriteLine(birthday);
+
+            Date lastDayOfMonth = new Date(month, lastDay);
+            lastDayOfMonth.NextDay();
+            Console.WriteLine(lastDayOfMonth.ToString());
+            
 
         }
     }
@@ -68,6 +73,7 @@ namespace CodeStepByStepObjectsandClasses
             {
                 // Mod checks if the month is 12, and if so carry over to January. 
                 month = (month % 12) + 1;
+                day = 1;
             }
         }
 
