@@ -124,14 +124,15 @@ namespace CodeStepByStepObjectsandClasses
                 destination.transAmount++;
                 return;
             }
-            else if (amount <= 0)
+            else if (balance < amount || balance > 5.00)
             {
+                amount = balance - transferFee;
+                destination.balance += amount;
+                balance = 0;
+                transAmount++;
                 return;
             }
-            else
-            {
-                return;
-            }
+            return;
         }
         public override string ToString() 
         {
