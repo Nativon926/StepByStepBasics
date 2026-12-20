@@ -19,7 +19,13 @@ namespace CodeStepByStepObjectsandClasses
             jimAcc.Deposit(70);
             jimAcc.TransactionFee(5);
 
-            Console.WriteLine(jimAcc.ToString());
+            BankAccount benAcc = new BankAccount("Ben");
+            benAcc.Deposit(90);
+            BankAccount aliceAcc = new BankAccount("Alice");
+            aliceAcc.Deposit(25);
+            benAcc.Transfer(aliceAcc, 5);
+            Console.WriteLine(benAcc.ToString());
+            Console.WriteLine(aliceAcc.ToString());
 
         }
     }
@@ -101,6 +107,24 @@ namespace CodeStepByStepObjectsandClasses
             }
         }
 
+        public void Transfer(BankAccount destination, double amount)
+        {
+            if (balance > amount)
+            {
+                transAmount++;
+                balance -= amount;
+                destination.balance += amount;
+                return;
+            }
+            else if (amount <= 0)
+            {
+                return;
+            }
+            else
+            {
+                return;
+            }
+        }
         public override string ToString() 
         {
             // Place negative sign before the dollar sign
