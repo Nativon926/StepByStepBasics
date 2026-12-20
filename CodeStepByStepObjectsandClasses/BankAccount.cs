@@ -70,6 +70,17 @@ namespace CodeStepByStepObjectsandClasses
             
             // Otherwise, do nothing.
         }
+
+        public override string ToString() 
+        {
+            // Place negative sign before the dollar sign
+            if(balance < 0)
+            {
+                return name + ", -$" + ((-1) * balance).ToString("F2");
+            }
+
+            return name + ", $" + balance.ToString("F2");
+        }
     }
 
 }
