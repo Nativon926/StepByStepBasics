@@ -12,7 +12,14 @@ namespace CodeStepByStepObjectsandClasses
             int amount = -100;
             ba.Deposit(amount);
 
-            Console.WriteLine("You deposited: {0}\nYour new balance is: {1}", amount, ba.Balance);
+            BankAccount jimAcc = new BankAccount("Jimmy");
+            jimAcc.Deposit(10);
+            jimAcc.Deposit(50);
+            jimAcc.Deposit(10);
+            jimAcc.Deposit(70);
+            jimAcc.TransactionFee(5);
+
+            Console.WriteLine(jimAcc.ToString());
 
         }
     }
@@ -21,6 +28,7 @@ namespace CodeStepByStepObjectsandClasses
     {
         private string name;
         private double balance;
+        private int transAmount;
 
         // Default constructor, creates a new account for the user with a balance of 0
         public BankAccount(string n)
@@ -48,8 +56,8 @@ namespace CodeStepByStepObjectsandClasses
             if (amount >= 0)
             {
                 balance += amount;
+                transAmount++;
             }
-
             // If negative do nothing.
         }
 
@@ -65,10 +73,32 @@ namespace CodeStepByStepObjectsandClasses
             if (amount <= balance)
             {
                 balance -= amount;
+                transAmount++;
             }
 
             
             // Otherwise, do nothing.
+        }
+
+        public bool TransactionFee(double amount)
+        {
+            double totalFee = 0.0;
+
+            for (int i = 1; i <= transAmount; i++)
+            {
+                totalFee += amount * i;
+            }
+
+            if (balance - totalFee > 0.0)
+            {
+                balance -= totalFee;
+                return true;
+            }
+            else
+            {
+                balance = 0.0;
+                return false;
+            }
         }
 
         public override string ToString() 
