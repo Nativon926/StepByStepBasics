@@ -27,6 +27,11 @@ namespace CodeStepByStepObjectsandClasses
             Console.WriteLine(benAcc.ToString());
             Console.WriteLine(aliceAcc.ToString());
 
+            // two transactions
+            benAcc.Transfer(aliceAcc, 5);
+            Console.WriteLine(benAcc.ToString());
+            Console.WriteLine(aliceAcc.ToString());
+
         }
     }
 
@@ -109,11 +114,14 @@ namespace CodeStepByStepObjectsandClasses
 
         public void Transfer(BankAccount destination, double amount)
         {
-            if (balance > amount)
+            double transferFee = 5;
+            double total = transferFee + amount;
+            if (balance >= total)
             {
-                transAmount++;
-                balance -= amount;
+                balance -= total;
                 destination.balance += amount;
+                transAmount++;
+                destination.transAmount++;
                 return;
             }
             else if (amount <= 0)
