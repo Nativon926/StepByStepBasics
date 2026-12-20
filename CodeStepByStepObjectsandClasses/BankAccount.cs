@@ -9,7 +9,7 @@ namespace CodeStepByStepObjectsandClasses
         public static void Main()
         {
             BankAccount ba = new BankAccount("Miranda");
-            int amount = 100;
+            int amount = -100;
             ba.Deposit(amount);
 
             Console.WriteLine("You deposited: {0}\nYour new balance is: {1}", amount, ba.Balance);
@@ -56,12 +56,18 @@ namespace CodeStepByStepObjectsandClasses
         // Withdraws a set amount of money from the user's account unless it's over the amount they have available.
         public void Withdraw(double amount)
         {
+            // Check validity of input, should not be negatives
+            if(amount < 0)
+            {
+                return;
+            }
             // if the amount is equal to or less than the balance withdraw
             if (amount <= balance)
             {
                 balance -= amount;
             }
 
+            
             // Otherwise, do nothing.
         }
     }
