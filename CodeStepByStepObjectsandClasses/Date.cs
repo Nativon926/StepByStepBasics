@@ -22,7 +22,7 @@ namespace CodeStepByStepObjectsandClasses
     }
     internal class Date
     {
-        private string month;
+        private int month;
         private int day;
 
         // Constructs a new date representing the given month and day
@@ -73,15 +73,7 @@ namespace CodeStepByStepObjectsandClasses
 
         public override string ToString()
         {
-            if (day < 10)
-            {
-                day = "0" + day;
-            }
-            if (month < 10)
-            {
-                month = "0" + month;
-            }
-            return month + "/" + day;
+            return month.ToString("D2") +"/" + day.ToString("D2");
         }
     }
 }
