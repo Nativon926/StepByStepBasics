@@ -3,7 +3,7 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
-	  <StartupObject>CodeStepByStepObjectsandClasses.Circle</StartupObject>
+	  <StartupObject>CodeStepByStepObjectsandClasses.ClockAdvance</StartupObject>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
