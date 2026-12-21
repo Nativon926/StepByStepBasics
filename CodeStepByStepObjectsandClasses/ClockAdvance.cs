@@ -74,7 +74,7 @@ namespace CodeStepByStepObjectsandClasses
             int minutesTest = this.minute + mins;
             if (minutesTest > 59)
             {
-                this.minute = minutesTest - 59;
+                this.minute = minutesTest - 60;
                 this.hour = this.hour + 1;
             }
 
