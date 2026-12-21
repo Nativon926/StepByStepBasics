@@ -8,13 +8,13 @@ namespace CodeStepByStepObjectsandClasses
     {
         public static void Main()
         {
-            ClockAdvance clock1 = new ClockAdvance(6, 58, "PM");
+            ClockAdvance clock1 = new ClockAdvance(6, 27, "PM");
             ClockAdvance clock2 = new ClockAdvance(1, 1, "am");
             ClockAdvance clock3 = new ClockAdvance(1, 2, "am");
 
             Console.WriteLine();
             Console.WriteLine(clock1.ToString());
-            clock1.Advance(5);
+            clock1.Advance(1);
             Console.WriteLine(clock1.ToString());
 
 
@@ -71,10 +71,10 @@ namespace CodeStepByStepObjectsandClasses
             int bareHours = mins / 60;
             // int bareMinutes = mins % 60;
 
-            int minutesTest = this.minute + mins;
-            if (minutesTest > 59)
+            this.minute = this.minute + mins;
+            if (this.minute > 60)
             {
-                this.minute = minutesTest - 60;
+                this.minute = this.minute - 61;
                 this.hour = this.hour + 1;
             }
 
