@@ -8,13 +8,13 @@ namespace CodeStepByStepObjectsandClasses
     {
         public static void Main()
         {
-            ClockAdvance clock1 = new ClockAdvance(6, 27, "PM");
+            ClockAdvance clock1 = new ClockAdvance(12, 00, "AM");
             ClockAdvance clock2 = new ClockAdvance(1, 1, "am");
             ClockAdvance clock3 = new ClockAdvance(1, 2, "am");
 
             Console.WriteLine();
             Console.WriteLine(clock1.ToString());
-            clock1.Advance(1);
+            clock1.Advance2(59);
             Console.WriteLine(clock1.ToString());
 
 
@@ -63,6 +63,39 @@ namespace CodeStepByStepObjectsandClasses
             else
             {
                 return false;
+            }
+        }
+
+        public void Advance2(int mins)
+        {
+            int total = 0;
+            int currentHour = this.hour % 12;
+
+            if(amPm.Equals("PM"))
+            {
+                currentHour += 12;
+            }
+
+            total = (currentHour * 60) + this.minute;
+            total = (total + mins) % 1440;
+
+            int hour24 = total / 60;
+            this.minute = total % 60;
+
+
+            if(hour24 >= 12)
+            {
+                amPm = "PM";
+            }
+            else
+            {
+                amPm = "AM";
+            }
+
+            this.hour = hour24 % 12;
+            if (this.hour == 0)
+            {
+                this.hour = 12;
             }
         }
 
