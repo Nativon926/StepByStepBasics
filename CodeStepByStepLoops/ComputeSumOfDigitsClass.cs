@@ -8,16 +8,20 @@ namespace CodeStepByStepLoops
     {
         public static void Main ()
         {
+
             int sum = 0;
             int userInt;
-            Console.Write("Type an Integer: ");
+          
+            Console.Write("Type an integer: ");
             userInt = Convert.ToInt32(Console.ReadLine());
+            int max = userInt;
 
-            for (int i = 0; i < userInt; i++)
+            while ( userInt > 0)
             {
-                sum = userInt % 10;
+                sum += userInt % 10;
+                userInt /= 10;
+                
             }
-
             Console.WriteLine("Digit sum is " + sum);
         }
     }
