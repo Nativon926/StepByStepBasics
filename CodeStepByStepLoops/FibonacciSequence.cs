@@ -15,15 +15,16 @@ namespace CodeStepByStepLoops
             // First Two Numbers of sequence, 0 and 1
             int n = 0;
             int n2 = 1;
-            Console.Write("{0}, {1}, ", n, n2);
 
-            // Should be 1
-            n = n + n2;
-            Console.Write("{0}, ", n);
-
-            // Should be 2
-            n = n + n2;
-            Console.Write("{0}, ", n);
+            do
+            {
+                // Output n and n1 to the console
+                Console.Write("n = {0} & n2 = {1}, ", n, n2);
+                // number 2 = number 1 + number 2
+                n2 = n + n2;
+                n = n2;
+                n2 = n + n2;
+            } while (n < max);
 
         }
     }
