@@ -10,14 +10,15 @@ namespace CodeStepByStepLoops
         {
             for (int i = 1; i < 6; i++)
             {
-                for (int j = 0; j < i; j++)
+                for (int j = (5 - i); j > 0; j--)
                 {
                     Console.Write(".");
                 }
-                for (int j = i; j < 5; j++)
+                for (int j = 0; j < i; j++)
                 {
                     Console.Write(i);
                 }
+
 
                 Console.WriteLine();
 
