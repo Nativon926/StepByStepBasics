@@ -20,13 +20,18 @@ namespace CodeStepByStepLoops
             do
             {
                 // Output n and n1 to the console
-                Console.Write("{0}, ", n);
+                Console.Write(n);
 
                 n2 = n + n1; // add previous two numbers together
                 n = n1; 
                 n1 = n2;
 
-            } while (n < max); // Keep the sequence going until max is met
+                if (n <= max)
+                {
+                    Console.Write(", ");
+                }
+
+            } while (n <= max); // Keep the sequence going until max is met
 
         }
     }
