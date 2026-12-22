@@ -14,17 +14,19 @@ namespace CodeStepByStepLoops
 
             // First Two Numbers of sequence, 0 and 1
             int n = 0;
+            int n1 = 1;
             int n2 = 1;
 
             do
             {
                 // Output n and n1 to the console
-                Console.Write("n = {0} & n2 = {1}, ", n, n2);
-                // number 2 = number 1 + number 2
-                n2 = n + n2;
-                n = n2;
-                n2 = n + n2;
-            } while (n < max);
+                Console.Write("{0}, ", n);
+
+                n2 = n + n1; // add previous two numbers together
+                n = n1; 
+                n1 = n2;
+
+            } while (n < max); // Keep the sequence going until max is met
 
         }
     }
