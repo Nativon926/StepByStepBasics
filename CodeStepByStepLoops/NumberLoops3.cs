@@ -13,13 +13,6 @@ namespace CodeStepByStepLoops
                 for (int j = 1; j < 6 - i; j++)
                 {
                     Console.Write(".");
-                    /* else if (j == i)
-                    {
-                        Console.Write(i);
-                    } else
-                    {
-                        Console.Write(".");
-                    }*/
                 }
                 
                 for(int j = i; j > 0; j--)
