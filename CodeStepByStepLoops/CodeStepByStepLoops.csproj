@@ -3,7 +3,7 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
-	  <StartupObject>CodeStepByStepLoops.NumberLoops3</StartupObject>
+	  <StartupObject>CodeStepByStepLoops.FibonacciSequence</StartupObject>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
