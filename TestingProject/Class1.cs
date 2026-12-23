@@ -8,18 +8,25 @@ namespace TestingProject
     {
         public static void Main()
         {
-            for (int i = 1; i <= 10; i++)
-            {
-                for (int j = 1; j <= 10 - i; j++)
-                {
-                    Console.Write(" ");
-                }
-                for (int j = 1; j <= 2 * i - 1; j++)
-                {
-                    Console.Write("*");
-                }
-                Console.WriteLine();
-            }
+            int a = 5;
+            int b = 1;
+            int c = 3;
+            int three = a;
+            int one = b + 1;
+
+            Axiom(a, b, c);
+            Axiom(c, three, 10);
+            three = Axiom(b + c, one + three, a + one);
+            a++;
+            b = 0;
+            a = Axiom(three, 2, one);
+        }
+
+        public static int Axiom(int c, int b, int a)
+        {
+            Console.WriteLine(a + " + " + c + " = " + b);
+            return a + b;
         }
     }
+    
 }
