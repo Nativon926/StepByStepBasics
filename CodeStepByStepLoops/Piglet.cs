@@ -17,7 +17,7 @@ namespace CodeStepByStepLoops
             Console.WriteLine("Welcome to Piglet!");
 
             roll = rand.Next(6);
-            Console.WriteLine("You rolled a {0} !", roll);
+            Console.WriteLine("You rolled a {0}!", roll);
             score += roll;
 
             while(roll != 1 && play)
@@ -34,7 +34,7 @@ namespace CodeStepByStepLoops
                     break;
                 }
                 roll = rand.Next(6);
-                Console.WriteLine("You rolled a {0} !", roll);
+                Console.WriteLine("You rolled a {0}!", roll);
                 if(roll == 1)
                 {
                     break;
