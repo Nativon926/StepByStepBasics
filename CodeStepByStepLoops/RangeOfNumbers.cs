@@ -23,12 +23,14 @@ namespace CodeStepByStepLoops
                 {
                     Console.Write("{0}, ", i);
                 }
+                Console.Write(end);
             } else
             {
                 for (int i = start; end < i; i--)
                 {
                     Console.Write("{0}, ");
                 }
+                Console.Write(start);
             }
             }
 
