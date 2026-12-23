@@ -8,38 +8,51 @@ namespace CodeStepByStepParameters
     {
         public static void Main()
         {
-
+            CoinFlipMethod(0, 'T');
         }
 
-        public static void CoinFlip(int k, char side)
+        public static void CoinFlipMethod(int k, char side)
         {
             var rand = new Random();
             int sideCount = 0;
             int sideInt = 0;
             char result = ' ';
 
+            if(k == 0)
+            {
+                Console.WriteLine("You got {0} 0 times in a row!", side);
+                return;
+            }
+
             while(sideCount < k)
             {
                 sideInt = rand.Next(2);
 
-                if(side == 0)
+                // sideInt is the number representation of heads or tails (could use unicode too, but may be confusing)
+                if(sideInt == 0)
                 {
                     // 0 means heads
                     result = 'H';
                 }
-                if (side == 1)
+                if (sideInt == 1)
                 {
                     // 1 means tails
                     result = 'T';
                 }
 
-                // Display the result next to the previous result, space inbetween. 
                 Console.Write("{0} ", result);
+
 
                 if(result == side)
                 {
                     // a consecutive result has either started or been found.
                     sideCount++;
+                    if(sideCount == k)
+                    {
+                        Console.WriteLine();
+                        Console.Write("You got {0} {1} times in a row!", side, sideCount);
+                        break;
+                    }
                 }
                 else
                 {
