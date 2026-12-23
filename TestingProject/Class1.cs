@@ -8,24 +8,24 @@ namespace TestingProject
     {
         public static void Main()
         {
-            int a = 5;
-            int b = 1;
-            int c = 3;
-            int three = a;
-            int one = b + 1;
+            int x = 5;
+            int y = 1;
+            int z = 9;
+            int w = y + 2;
 
-            Axiom(a, b, c);
-            Axiom(c, three, 10);
-            three = Axiom(b + c, one + three, a + one);
-            a++;
-            b = 0;
-            a = Axiom(three, 2, one);
+            Surprise(x, y);
+            x = Surprise(z, w);
+            w++;
+            z = Surprise(w, x);
+            Surprise(y, z);
         }
 
-        public static int Axiom(int c, int b, int a)
+        public static int Surprise(int y, int x)
         {
-            Console.WriteLine(a + " + " + c + " = " + b);
-            return a + b;
+            x++;
+            Console.WriteLine(x + " " + y);
+            y--;
+            return x;
         }
     }
     
