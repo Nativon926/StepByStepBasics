@@ -24,6 +24,18 @@ namespace CodeStepByStepParameters
                 return;
             }
 
+            if(k < 0)
+            {
+                Console.Write("ERROR!");
+                return;
+            }
+
+            if(side != 'T' && side != 'H')
+            {
+                Console.Write("ERROR!");
+                return;
+            }
+
             while(sideCount < k)
             {
                 sideInt = rand.Next(2);
