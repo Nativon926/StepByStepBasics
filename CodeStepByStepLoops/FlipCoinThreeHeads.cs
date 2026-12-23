@@ -14,7 +14,7 @@ namespace CodeStepByStepLoops
 
             while (hCount < 3)
             {
-                roll = rand.NextInt64(0, 2);
+                roll = rand.Next(2);
                 if (roll == 0)
                 {
                     Console.Write("H ");
@@ -23,10 +23,11 @@ namespace CodeStepByStepLoops
                 if (roll == 1)
                 {
                     Console.Write("T ");
+                    hCount = 0;
                 }
 
             }
-
+            Console.WriteLine();
             Console.WriteLine("Three heads in a row!");
         }
     }
