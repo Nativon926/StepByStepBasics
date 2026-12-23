@@ -8,18 +8,25 @@ namespace CodeStepByStepParameters
     {
         public static void Main()
         {
-            Console.Write(FactorialMethod(4));
+            Console.Write(FactorialMethod(11));
         }
 
         public static int FactorialMethod(int n)
         {
-            int factorial = 0;
-            for(int i = 1; i <n; i++)
+            int total = n;
+
+            if (n == 0)
             {
-                factorial = i * (i + 1);
+                total = 1;
             }
 
-            return factorial;
+            while (n > 1)
+            {
+                total = total * (n - 1);
+                n = n - 1;
+            }
+
+            return total;
         }
     }
 }
