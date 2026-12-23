@@ -4,7 +4,7 @@
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
-	  <StartupObject>CodeStepByStepParameters.CountUnique</StartupObject>
+	  <StartupObject>CodeStepByStepParameters.DaysInMonth</StartupObject>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
