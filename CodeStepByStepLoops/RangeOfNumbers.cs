@@ -24,16 +24,17 @@ namespace CodeStepByStepLoops
                     Console.Write("{0}, ", i);
                 }
                 Console.Write(end);
-            } else
+            }
+            else 
             {
                 for (int i = start; end < i; i--)
                 {
-                    Console.Write("{0}, ");
+                    Console.Write("{0}, ", i);
                 }
-                Console.Write(start);
+                Console.Write(end);
             }
-            }
-
-        }
-    }
+           
+        }   
+    }    
+}
 
