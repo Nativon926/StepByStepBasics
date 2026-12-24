@@ -37,7 +37,7 @@ namespace CodeStepByStepParameters
                 if (daysInRow == 3 && previousTotal >= currentTotal)
                 {
                     daysInRow = 0;
-                    Console.WriteLine("Start Over.")
+                    Console.WriteLine("Start Over.");
                 }
                 currentTotal = +minutes;
                 Console.WriteLine("Great job!");
@@ -50,7 +50,7 @@ namespace CodeStepByStepParameters
 
             }
 
-            Console.WriteLine("Reached your goal in ")
+            Console.WriteLine("Reached your goal in ");
         }
     }
 }
