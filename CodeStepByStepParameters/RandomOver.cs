@@ -17,11 +17,11 @@ namespace CodeStepByStepParameters
             int current = rand.Next(max);
 
             // at least one number should be printed regardless of its amount.
-            Console.Write("Random number: {0}", current);
+            Console.WriteLine("Random number: {0}", current);
             while(current < n)
             {
                 current = rand.Next(max);
-                Console.Write("Random number: {0}", current);
+                Console.WriteLine("Random number: {0}", current);
             }
         }
     }
